@@ -1,0 +1,129 @@
+/*
+ * Deep Glossy Emerald (#043927) + Warm Ivory (#FCFBF7) + Vintage Gold (#C5A059)
+ * Default theme: `glossy-emerald-cream` (Deep glossy emerald + ivory + vintage gold).
+ * Light toggle:  `cream-emerald-light` (Warm ivory canvas + deep glossy emerald + gold).
+ */
+
+:root,
+[data-theme='glossy-emerald-cream'] {
+  color-scheme: dark;
+
+  /* Core signature triad */
+  --color-bg: #043927;
+  --color-bg-secondary: #032c1e;
+  --color-surface: #074a33;
+  --color-surface-elevated: #0b5a3f;
+  --color-surface-glass: rgba(7, 74, 51, 0.72);
+  --color-nav-bg: rgba(4, 57, 39, 0.84);
+  --color-forest: #043927;
+
+  /* Vintage Gold & Ivory accents */
+  --color-primary: #c5a059;
+  --color-primary-bright: #dec080;
+  --color-primary-soft: rgba(197, 160, 89, 0.16);
+  --color-primary-glow: rgba(197, 160, 89, 0.34);
+  --color-secondary: #fcfbf7;
+  --color-secondary-soft: rgba(252, 251, 247, 0.11);
+  --color-secondary-glow: rgba(252, 251, 247, 0.22);
+  --color-cream: #fcfbf7;
+  --color-cream-soft: #f0ebe0;
+  --color-lime: #c5a059;
+  --color-gold: #c5a059;
+  --color-cyan: #7fd6be;
+  --color-coral: #ff8b73;
+
+  /* Typography & neutrals */
+  --color-text: #fcfbf7;
+  --color-text-secondary: #ede7d9;
+  --color-muted: #dcd5c5;
+  --color-border: rgba(252, 251, 247, 0.14);
+  --color-border-strong: rgba(197, 160, 89, 0.38);
+
+  /* Glossy specular lighting & gradients */
+  --color-grid-line: rgba(252, 251, 247, 0.055);
+  --color-atmosphere-1: rgba(197, 160, 89, 0.15);
+  --color-atmosphere-2: rgba(252, 251, 247, 0.08);
+  --gradient-accent: linear-gradient(135deg, #fcfbf7 0%, #dec080 50%, #c5a059 100%);
+  --gradient-button-gloss: linear-gradient(180deg, #d8b56d 0%, #b58f46 100%);
+  --color-btn-primary-text: #043927;
+  --gradient-surface: linear-gradient(
+    155deg,
+    rgba(252, 251, 247, 0.12) 0%,
+    rgba(197, 160, 89, 0.05) 38%,
+    rgba(3, 44, 30, 0.24) 100%
+  );
+  --highlight-hairline: rgba(252, 251, 247, 0.38);
+
+  /* Shadows & glossy depth */
+  --shadow-glass: 0 24px 60px -28px rgba(1, 20, 13, 0.88),
+    inset 0 1px 0 rgba(252, 251, 247, 0.2),
+    inset 0 -1px 0 rgba(197, 160, 89, 0.14);
+  --shadow-glow-primary: 0 0 0 1px rgba(197, 160, 89, 0.48),
+    0 18px 42px -18px rgba(197, 160, 89, 0.35),
+    inset 0 1px 0 rgba(252, 251, 247, 0.28);
+  --shadow-glow-secondary: 0 0 0 1px rgba(252, 251, 247, 0.32),
+    0 18px 42px -18px rgba(252, 251, 247, 0.2),
+    inset 0 1px 0 rgba(252, 251, 247, 0.3);
+
+  /* Motion & geometry */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --radius-card: 1.25rem;
+  --radius-control: 0.75rem;
+}
+
+[data-theme='cream-emerald-light'] {
+  color-scheme: light;
+
+  /* Warm Ivory canvas + Deep Glossy Emerald ink + Vintage Gold accents */
+  --color-bg: #fcfbf7;
+  --color-bg-secondary: #f2eee4;
+  --color-surface: #ffffff;
+  --color-surface-elevated: #fcfbf7;
+  --color-surface-glass: rgba(255, 255, 255, 0.88);
+  --color-nav-bg: rgba(252, 251, 247, 0.88);
+  --color-forest: #043927;
+
+  /* Accents */
+  --color-primary: #043927;
+  --color-primary-bright: #07593d;
+  --color-primary-soft: rgba(4, 57, 39, 0.09);
+  --color-primary-glow: rgba(4, 57, 39, 0.18);
+  --color-secondary: #9c7935;
+  --color-secondary-soft: rgba(197, 160, 89, 0.14);
+  --color-secondary-glow: rgba(197, 160, 89, 0.24);
+  --color-cream: #fcfbf7;
+  --color-cream-soft: #f2eee4;
+  --color-lime: #9c7935;
+  --color-gold: #9c7935;
+  --color-cyan: #0b6e58;
+  --color-coral: #b9442c;
+
+  /* Typography & neutrals */
+  --color-text: #043927;
+  --color-text-secondary: #154534;
+  --color-muted: #2e5245;
+  --color-border: rgba(4, 57, 39, 0.12);
+  --color-border-strong: rgba(197, 160, 89, 0.42);
+
+  /* Glossy ivory lighting */
+  --color-grid-line: rgba(4, 57, 39, 0.05);
+  --color-atmosphere-1: rgba(197, 160, 89, 0.12);
+  --color-atmosphere-2: rgba(4, 57, 39, 0.07);
+  --gradient-accent: linear-gradient(135deg, #043927 0%, #0b5a3f 48%, #c5a059 100%);
+  --gradient-button-gloss: linear-gradient(180deg, #0b5a3f 0%, #043927 100%);
+  --color-btn-primary-text: #fcfbf7;
+  --gradient-surface: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(252, 251, 247, 0.78) 100%
+  );
+  --highlight-hairline: rgba(255, 255, 255, 0.98);
+
+  /* Shadows & depth */
+  --shadow-glass: 0 18px 46px -26px rgba(4, 57, 39, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --shadow-glow-primary: 0 0 0 1px rgba(197, 160, 89, 0.4),
+    0 16px 34px -18px rgba(4, 57, 39, 0.22);
+  --shadow-glow-secondary: 0 0 0 1px rgba(4, 57, 39, 0.24),
+    0 16px 34px -18px rgba(197, 160, 89, 0.22);
+}
