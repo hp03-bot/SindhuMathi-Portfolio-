@@ -78,12 +78,12 @@ export const personalProfile: PersonalProfile = {
   intro:
     "Hi, I'm Sindhumathi K — a Data Analyst passionate about transforming raw data into meaningful insights through Python, SQL, Excel, and Power BI.",
   summary:
-    'A motivated and enthusiastic graduate with a strong foundation in Data Science, Python programming, SQL, and data analytics. Successfully completed a Data Science course, gaining practical knowledge in data cleaning, data visualization, statistical analysis, and machine learning techniques. Hands-on experience through academic projects has developed the ability to analyse complex datasets, identify meaningful patterns, and generate actionable insights. Eager to apply analytical and technical skills to real-world business challenges and contribute to data-driven decision-making and organizational growth.',
+    'Motivated Data Analyst with a B.Tech. in Agricultural Engineering and six months of hands-on Data Analytics internship experience. Proficient in Python, SQL, MySQL, Advanced Excel and Power BI, with practical knowledge of data cleaning, exploratory data analysis, statistical analysis, data visualization and machine learning. Experienced in analytical projects involving customer behaviour, retail sales analysis and forecasting. Eager to transform data into actionable insights and support data-driven business decisions.',
   aboutQuote:
     'Data is more than numbers. It is a story waiting to be discovered.',
   aboutParagraphs: [
-    'A motivated and enthusiastic B.Tech. Agricultural Engineering graduate from VSB College of Engineering Technical Campus with a strong foundation in Data Science, Python programming, SQL, and data analytics.',
-    'Successfully completed a Data Science Certification at Profenaa Technologies, Tiruppur, gaining practical knowledge in data cleaning, data visualization, statistical analysis, and machine learning techniques.',
+    'Motivated Data Analyst with a B.Tech. in Agricultural Engineering from VSB College of Engineering Technical Campus (2022–2026) and six months of hands-on Data Analytics internship experience.',
+    'Proficient in Python, SQL, MySQL, Advanced Excel, and Power BI—with practical knowledge of data cleaning, exploratory data analysis, statistical analysis, data visualization, and machine learning backed by a Data Science Certification from Profenaa Technologies, Tiruppur.',
   ],
   analyticalInterests: [
     'Exploratory Data Analysis',
@@ -167,17 +167,17 @@ export const personalProfile: PersonalProfile = {
   ],
   experience: [
     {
-      role: 'Data Analytics Internship',
+      role: 'Data Analytics Intern',
       organization: 'Vizweb Solutions, Tirupur',
       type: 'internship',
-      period: 'June 2026 – December 2026 (6 Months)',
+      period: 'June 2026 – December 2026',
       location: 'Tirupur, Tamil Nadu, India',
       summary:
-        'Completed a 6-month Data Analytics Internship under Vizweb Solutions with an A grade.',
-      achievement: 'Completed internship with an A grade.',
+        'Successfully completed a six-month Data Analytics internship with an A Grade evaluation.',
+      achievement: 'Completed internship with an A Grade evaluation.',
       highlights: [
-        'Completed a 6-month Data Analytics Internship at Vizweb Solutions, Tirupur.',
-        'Awarded an A grade upon successful completion.',
+        'Successfully completed a six-month Data Analytics internship with an A Grade evaluation.',
+        'Gained practical knowledge of Data Analysis and Data Visualization using analytical tools.',
       ],
     },
   ],

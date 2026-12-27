@@ -6,11 +6,14 @@ import {
   Code2,
   Database,
   FileSpreadsheet,
+  Filter,
+  FlaskConical,
   LineChart,
   SearchCode,
   Sigma,
   Sparkles,
   Table2,
+  Terminal,
   TrendingUp,
 } from 'lucide-react';
 import { Badge, GlassCard } from '@/components/ui';
@@ -19,6 +22,7 @@ import { cn } from '@/lib/utils';
 
 export const skillIconMap: Record<SkillIconKey, typeof Code2> = {
   python: Code2,
+  sql: Terminal,
   mysql: Database,
   excel: FileSpreadsheet,
   powerbi: BarChart3,
@@ -28,8 +32,10 @@ export const skillIconMap: Record<SkillIconKey, typeof Code2> = {
   seaborn: Sparkles,
   statistics: Activity,
   eda: SearchCode,
+  cleaning: Filter,
   regression: TrendingUp,
   sklearn: Brain,
+  scipy: FlaskConical,
 };
 
 export interface SkillCardProps {

@@ -1,5 +1,6 @@
 export type SkillIconKey =
   | 'python'
+  | 'sql'
   | 'mysql'
   | 'excel'
   | 'powerbi'
@@ -9,8 +10,10 @@ export type SkillIconKey =
   | 'seaborn'
   | 'statistics'
   | 'eda'
+  | 'cleaning'
   | 'regression'
-  | 'sklearn';
+  | 'sklearn'
+  | 'scipy';
 
 export type SkillSource = 'resume' | 'project';
 
@@ -52,6 +55,20 @@ export const skillItems: SkillItem[] = [
     ],
     iconKey: 'python',
     span: 'wide',
+  },
+  {
+    id: 'sql',
+    name: 'SQL',
+    category: 'Programming',
+    source: 'resume',
+    summary:
+      'Declarative query language for filtering, joining, aggregating, and extracting structured datasets.',
+    roleInAnalysis:
+      'Enables reproducible data extraction and aggregation directly from relational databases before analysis and visualization.',
+    highlights: ['SELECT & JOINs', 'GROUP BY', 'Filtering', 'Aggregations'],
+    relatedProjectSlugs: [],
+    iconKey: 'sql',
+    span: 'standard',
   },
   {
     id: 'mysql',
@@ -135,7 +152,7 @@ export const skillItems: SkillItem[] = [
     id: 'matplotlib',
     name: 'Matplotlib',
     category: 'Data Visualization',
-    source: 'project',
+    source: 'resume',
     summary:
       'Customizable Python plotting library for distributions, trends, and regression lines.',
     roleInAnalysis:
@@ -153,7 +170,7 @@ export const skillItems: SkillItem[] = [
     id: 'seaborn',
     name: 'Seaborn',
     category: 'Data Visualization',
-    source: 'project',
+    source: 'resume',
     summary:
       'Statistical visualization layer built on Matplotlib for heatmaps and distributions.',
     roleInAnalysis:
@@ -168,10 +185,28 @@ export const skillItems: SkillItem[] = [
     span: 'standard',
   },
   {
+    id: 'data-cleaning',
+    name: 'Data Cleaning',
+    category: 'Data Analysis',
+    source: 'resume',
+    summary:
+      'Preparing raw datasets by resolving missing values, duplicates, formatting issues, and outliers.',
+    roleInAnalysis:
+      'Ensures every downstream summary statistic, chart, and regression model is built on dependable, consistent records.',
+    highlights: ['Missing values', 'Deduplication', 'Validation', 'Formatting'],
+    relatedProjectSlugs: [
+      'credit-card-fraud-detection',
+      'agricultural-price-prediction',
+      'retail-sales-analysis',
+    ],
+    iconKey: 'cleaning',
+    span: 'standard',
+  },
+  {
     id: 'statistical-analysis',
     name: 'Statistical Analysis',
-    category: 'Statistics & Machine Learning',
-    source: 'project',
+    category: 'Data Analysis',
+    source: 'resume',
     summary:
       'Descriptive statistics, Z-Score anomaly detection, and ANOVA group comparisons.',
     roleInAnalysis:
@@ -187,8 +222,8 @@ export const skillItems: SkillItem[] = [
   {
     id: 'eda',
     name: 'Exploratory Data Analysis',
-    category: 'Statistics & Machine Learning',
-    source: 'project',
+    category: 'Data Analysis',
+    source: 'resume',
     summary:
       'Systematic discovery of patterns, skewness, missing values, and anomalies.',
     roleInAnalysis:
@@ -203,10 +238,24 @@ export const skillItems: SkillItem[] = [
     span: 'standard',
   },
   {
+    id: 'scipy',
+    name: 'SciPy',
+    category: 'Statistics & Machine Learning',
+    source: 'resume',
+    summary:
+      'Scientific Python library used for statistical tests including ANOVA group comparisons.',
+    roleInAnalysis:
+      'Supports statistical hypothesis testing and quantitative comparison in retail sales analysis.',
+    highlights: ['ANOVA', 'Statistical testing', 'Hypothesis framing', 'Scientific computing'],
+    relatedProjectSlugs: ['retail-sales-analysis'],
+    iconKey: 'scipy',
+    span: 'standard',
+  },
+  {
     id: 'linear-regression',
     name: 'Linear Regression',
     category: 'Statistics & Machine Learning',
-    source: 'project',
+    source: 'resume',
     summary:
       'Interpretable baseline regression for trend estimation and short-horizon forecasting.',
     roleInAnalysis:
@@ -223,7 +272,7 @@ export const skillItems: SkillItem[] = [
     id: 'scikit-learn',
     name: 'Scikit-learn',
     category: 'Statistics & Machine Learning',
-    source: 'project',
+    source: 'resume',
     summary:
       'Python machine learning library used for regression modeling and workflow consistency.',
     roleInAnalysis:

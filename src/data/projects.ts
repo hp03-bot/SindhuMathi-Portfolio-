@@ -54,10 +54,10 @@ export const projects: ProjectItem[] = [
     id: 'credit-card-fraud-detection',
     number: '01',
     slug: 'credit-card-fraud-detection',
-    title: 'Credit Card Fraud Detection Using Python',
+    title: 'Credit Card Fraud Detection & Transaction Analysis',
     shortTitle: 'Credit Card Fraud Detection',
     summary:
-      'Analyzed credit card transaction data to explore suspicious transaction patterns using exploratory data analysis, statistical techniques, and the Z-Score method.',
+      'Analysed credit card transaction data to identify patterns and potentially suspicious transactions using EDA, statistical analysis, data visualization, and the Z-score method.',
     overview:
       'An exploratory and statistical analysis project focused on identifying unusual credit card transaction values using Python, distribution analysis, and Z-Score standardization.',
     problemStatement:
@@ -139,10 +139,10 @@ export const projects: ProjectItem[] = [
     id: 'agricultural-price-prediction',
     number: '02',
     slug: 'agricultural-price-prediction',
-    title: 'Agricultural Market Price Prediction Using Python',
-    shortTitle: 'Agricultural Price Prediction',
+    title: 'Agricultural Market Price Forecasting',
+    shortTitle: 'Agricultural Price Forecasting',
     summary:
-      'Analyzed tomato market prices and explored future price forecasting using Linear Regression, EDA, and time-series analysis.',
+      'Analysed historical tomato market prices to understand price trends and patterns, building a Linear Regression model to forecast market prices for the next seven days.',
     overview:
       'Bridging Agricultural Engineering domain intuition with Python analytics, this project examines historical tomato price movements and evaluates a Linear Regression approach toward a seven-day forecasting objective.',
     problemStatement:
@@ -224,10 +224,10 @@ export const projects: ProjectItem[] = [
     id: 'retail-sales-analysis',
     number: '03',
     slug: 'retail-sales-analysis',
-    title: 'Retail Sales Analysis, Customer Cohort Analysis & Sales Forecasting',
+    title: 'Retail Sales & Customer Cohort Analysis',
     shortTitle: 'Retail Sales & Cohort Analysis',
     summary:
-      'Analyzed retail sales trends and customer retention patterns using statistical comparison, cohort analysis, and Linear Regression.',
+      'Analysed retail sales performance, customer retention, and business trends using cohort analysis, ANOVA for statistical comparison, and Linear Regression for sales forecasting.',
     overview:
       'An integrated retail analytics study uniting revenue trend exploration, customer cohort retention analysis, ANOVA group comparison, and Linear Regression forecasting.',
     problemStatement:
